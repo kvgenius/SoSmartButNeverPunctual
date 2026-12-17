@@ -5,6 +5,8 @@ name: Auto Release
 on:
   push:
     branches: [main]
+  # Lets a release be started again by hand (Actions, Run workflow), e.g. after a fix in KVG_Standards.
+  workflow_dispatch:
 
 permissions:
   contents: write
